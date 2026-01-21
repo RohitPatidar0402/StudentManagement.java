@@ -32,10 +32,10 @@ public class StudentManagement {
             System.out.print("Enter your choice: ");
 
             int choice = sc.nextInt();
-            sc.nextLine(); // consume newline
+            sc.nextLine(); // consume newline here we start new line 
 
             switch (choice) {
-                case 1: // Add Student
+                case 1: // here we Add Student 
                     System.out.print("Enter ID: ");
                     int id = sc.nextInt();
                     sc.nextLine();
@@ -109,3 +109,4 @@ public class StudentManagement {
     }
 
 }
+
